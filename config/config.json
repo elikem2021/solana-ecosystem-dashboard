@@ -1,0 +1,18 @@
+{
+  "rpc_endpoints": [
+    "https://api.mainnet-beta.solana.com",
+    "https://solana-rpc.publicnode.com"
+  ],
+  "defillama_url": "https://api.llama.fi/v2/chains",
+  "coingecko_url": "https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=usd&include_24hr_change=true&include_market_cap=true",
+  "request_timeout_seconds": 15,
+  "refresh_seconds": 300,
+  "history_limit": 288,
+  "anomaly_thresholds": {
+    "min_tps": 1000,
+    "max_block_age_seconds": 180,
+    "max_delinquent_stake_pct": 5,
+    "max_abs_price_change_24h_pct": 10,
+    "max_abs_tvl_change_1d_pct": 10
+  }
+}

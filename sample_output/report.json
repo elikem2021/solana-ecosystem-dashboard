@@ -1,0 +1,53 @@
+{
+  "version": "1.0.0",
+  "generated_at_utc": "2026-08-29T15:50:20.279646Z",
+  "solana": {
+    "rpc_endpoint": "https://api.mainnet-beta.solana.com",
+    "slot": 442644822,
+    "block_time_unix": 1788018601,
+    "block_time_utc": "2026-08-29T15:50:01Z",
+    "health": "ok",
+    "epoch": {
+      "number": 1024,
+      "absolute_slot": 442644822,
+      "slot_index": 276822,
+      "slots_in_epoch": 432000,
+      "progress_pct": 64.07916666666667
+    },
+    "performance": {
+      "sample_period_seconds": 60,
+      "num_transactions": 244144,
+      "num_slots": 193,
+      "tps": 4069.0666666666666,
+      "avg_slot_time_ms": 310.880829015544
+    },
+    "validators": {
+      "current_count": 688,
+      "delinquent_count": 9,
+      "current_stake_sol": 436115948.3565646,
+      "delinquent_stake_sol": 18340.78306559,
+      "delinquent_stake_pct": 0.004205306375192647,
+      "average_commission_pct": 13.456241032998566
+    },
+    "supply": {
+      "total_sol": 633078999.602786,
+      "circulating_sol": 584161459.4911747,
+      "non_circulating_sol": 48917540.111611195,
+      "circulating_pct": 92.27307490182054
+    }
+  },
+  "defillama": {
+    "chain": "Solana",
+    "token_symbol": "SOL",
+    "tvl_usd": 5847982988.90708,
+    "source_url": "https://api.llama.fi/v2/chains"
+  },
+  "coingecko": {
+    "price_usd": 105.04,
+    "change_24h_pct": -0.8039102125894556,
+    "market_cap_usd": 61353955917.055534,
+    "source_url": "https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=usd&include_24hr_change=true&include_market_cap=true"
+  },
+  "source_failures": [],
+  "anomalies": []
+}
